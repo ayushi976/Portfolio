@@ -1,4 +1,4 @@
-portfolio link- https://astounding-biscotti-b6cb65.netlify.app/
+portfolio link- https://jolly-strudel-bce503.netlify.app/
 # Ayushi — Developer & UI/UX Portfolio
 
 This project contains a **frontend** (static site) and a **backend** (minimal API).  
