@@ -25,6 +25,25 @@ fetch('projects.json')
   });
 
 // ----------------------
+// Skills Section Loader
+// ----------------------
+const skills = [
+  "HTML", "CSS", "JavaScript", "React", "Node.js",
+  "PHP", "MySQL", "Go (Basics)", "DSA","Linux", "Git","c#",
+  "Figma", "Canva"
+];
+
+const skillsTags = document.getElementById("skillsTags");
+if (skillsTags) {
+  skills.forEach(skill => {
+    const tag = document.createElement("span");
+    tag.className = "tag";
+    tag.textContent = skill;
+    skillsTags.appendChild(tag);
+  });
+}
+
+// ----------------------
 // Theme Toggle
 // ----------------------
 const themeToggle = document.getElementById("themeToggle");
@@ -47,7 +66,7 @@ themeToggle.addEventListener("click", () => {
 });
 
 // ----------------------
-// Contact Form Handler (optional future use)
+// Contact Form Handler
 // ----------------------
 const contactForm = document.getElementById("contactForm");
 
