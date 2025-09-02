@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayushi • Developer & UI/UX</title>
+  <meta name="description" content="Portfolio of Ayushi — Developer & UI/UX Designer. Wipro TalentNext trainee, author of 'Debugging Myself'.">
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#">Ayushi<span>.</span></a>
+      <button id="themeToggle" aria-label="Toggle theme">◎</button>
+      <ul class="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero container">
+    <div class="hero__text">
+      <h1>Hey, I'm <span>Ayushi</span></h1>
+      <p class="lead">
+        Developer • UI/UX Designer • Author of <a href="https://amzn.in/d/96twmSP" target="_blank" rel="noreferrer">“Debugging Myself”</a>
+      </p>
+      <p class="sublead">
+        I craft fast, clean interfaces with human-centered thinking — and I love shipping delightful details.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="mailto:ayushir724@gmail.com">Hire Me</a>
+        <a class="btn ghost" href="Ayushi%20cu%20format%20resume.pdf" download>Download Resume</a>
+        <a class="btn ghost" href="https://github.com/ayushi976" target="_blank" rel="noreferrer">GitHub</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/ayushi-7a8aa6248" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </div>
+    <div class="hero__photo">
+      <img src="assets/profile-1.jpg" alt="Ayushi portrait" />
+      <div class="chip">Wipro TalentNext Trainee</div>
+    </div>
+  </section>
+
+  <section id="about" class="container split">
+    <div>
+      <h2>About Me</h2>
+      <p>
+        To pursue a dynamic and growth-oriented role in UI/UX design and web development that fosters creativity, innovation, and continuous learning. I aim to contribute to impactful, user-centric digital solutions by combining a strong foundation in design principles with technical expertise in Linux and a growing knowledge of the Go programming language. Passionate about creating seamless user experiences, I thrive in collaborative environments and seek opportunities that value innovation and a forward-thinking approach to digital product development.
+      <ul class="keypoints">
+        <li><strong>Location:</strong> Mohali, Punjab</li>
+        <li><strong>Email:</strong> <a href="mailto:ayushir724@gmail.com">ayushir724@gmail.com</a></li>
+        <li><strong>Open to:</strong> UI/UX, Frontend, and Product Internships</li>
+      </ul>
+    </div>
+    <aside class="about__card">
+      <img class="about__img" src="assets/profile-2.jpg" alt="Ayushi second portrait" />
+      <div class="about__badge">Author ✦ Designer ✦ Developer</div>
+    </aside>
+  </section>
+
+  <section id="skills" class="container">
+    <h2>Tech & Tools</h2>
+    <div class="tags" id="skillsTags"></div>
+    <div class="stack-note">Also comfortable with Git, Linux, and design tools like Figma & Canva.</div>
+  </section>
+
+  <section id="projects" class="container">
+    <h2>Featured Projects</h2>
+    <div class="grid" id="projectGrid"></div>
+  </section>
+
+  <section id="achievements" class="container">
+    <h2>Achievements & Activities</h2>
+    <ul class="ach-list">
+     <li>Certified in <strong>Foundation of Cloud IoT Edge ML</strong> by IIT Kanpur (NPTEL), Apr 2025.</li>
+     <a href="https://drive.google.com/file/d/1HtNx8mc2GY4l0KY147hC7c6eB3J95gT_/view?usp=drive_link" target="_blank">View Certificate</a>
+      <li><strong>Wipro TalentNext</strong> training — industry-ready foundations.</li>
+      <li>Class Representative (CSE 3rd Year).</li>
+      <li>Hackathons: “Hack and Win” (CGC Jhanjheri), “Hack Fest” by SAP, Chandigarh University.</li>
+      <li>IEEE Student Member, Chandigarh University.</li>
+      <li> Volunteered during cricketer Arshdeep Singh’s visit.</li>
+    </ul>
+  </section>
+
+  <section class="cta container">
+    <h3>Book: Debugging Myself — A Memoir of Errors, Edits & Becoming Enough</h3>
+    <p>My creative side meets my engineering discipline. Writing taught me empathy — the most underrated UX skill.</p>
+    <a class="btn primary" href="https://amzn.in/d/96twmSP" target="_blank" rel="noreferrer">Read on Amazon</a>
+  </section>
+
+  <footer id="contact" class="site-footer">
+    <div class="container foot-grid">
+      <div>
+        <h4>Let’s build something meaningful.</h4>
+        <p><a href="mailto:ayushir724@gmail.com">ayushir724@gmail.com</a></p>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <input type="text" id="name" placeholder="Your name" required>
+        <input type="email" id="email" placeholder="Your email" required>
+        <textarea id="message" rows="3" placeholder="Your message" required></textarea>
+        <button class="btn primary" type="submit">Send</button>
+        <p class="mini" id="formStatus" role="status"></p>
+      </form>
+    </div>
+    <p class="mini made">Designed & coded by Ayushi.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+[
+{
+    "title": "Docker Code Server",
+    "tagline": "Cloud VS Code in Docker",
+    "description": "Deployed a full-featured, browser-accessible VS Code IDE using Docker containers with secure, multi-language dev environments.",
+    "tech": [
+      "Docker",
+      "Linux",
+      "Nginx"
+    ],
+    "links": {
+       "href": "http://localhost:8443/?folder=/config/workspace"
+      }
+  },
+    
+  
+  {
+    "title": "Anndaan App — Donor + Receiver",
+    "tagline": "Donation & Food Drive Platform",
+    "description": "A clean, simple app to connect donors with NGOs and coordinate food drives with campaign tracking and listings.",
+    "tech": [
+      "Android",
+      "Java",
+      "Firebase (assumed)"
+    ],
+    "links": {
+      "apk": "https://drive.google.com/file/d/1kGM2TWGnQL5gNhXK9BiDxY0v90BOsZI8/view?usp=drivesdk"
+    }
+  },
+  {
+    "title": "Personal Voice Assistant",
+    "tagline": "Speech-powered desktop helper",
+    "description": "Voice commands with Google TTS/Speech Recognition for web search, weather, and basic system actions.",
+    "tech": [
+      "Python",
+      "SpeechRecognition",
+      "gTTS"
+    ],
+    "links": {}
+  },
+ {
+  "title": "Nykaa UI Clone",
+  "tagline": "Responsive e-commerce front-end",
+  "description": "A responsive front-end clone of Nykaa focused on product listing, cart interactions, and filters.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "links": {
+    "href":"https://github.com/ayushi976/NYKAA-CLONE"
+    
+  }
+}
+]
